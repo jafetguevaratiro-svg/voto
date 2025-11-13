@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Voto Electrónico - modo prueba</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <img src="imgciro.png/ciro.png" alt="Logo Institución Educativa">
+    <div>
+      <h1>VOTO ELECTRÓNICO ESCOLAR</h1>
+      <p class="lead"><b>I.E. CIRO ALEGRIA BAZAN - ANTA - ELECCIONES MUNICIPALES ESCOLARES 2025</b></p>
+    </div>
+    <img src="imgmuni.png/muni.png" alt="Escudo IE">
+  </header>
+
+  <div class="card">
+    <label for="dni">DNI del estudiante</label>
+    <input id="dni" type="text" inputmode="numeric" maxlength="8" placeholder="#dni">
+
+    <div style="margin-top:10px">
+      <label>Selecciona la lista:</label>
+      <div class="listas">
+        <div class="lista">
+          <img src="imgmuni.png/muni.png" alt="Logo Lista 1">
+          <strong>Lista 1 </strong>
+          <div class="candidates">
+            <div>1. Ana Pérez</div>
+            <div>2. Juan Gómez</div>
+          </div>
+          <div style="margin-top:10px">
+            <input type="radio" id="lista1" name="lista" value="lista1">
+            <label for="lista1">Votar por Lista 1</label>
+          </div>
+        </div>
+
+        <div class="lista">
+          <img src="imgmuni.png/muni.png" alt="Logo Lista 2">
+          <strong>Lista 2 </strong>
+          <div class="candidates">
+            <div>1. Luis Ramírez</div>
+            <div>2. María Quispe</div>
+          </div>
+          <div style="margin-top:8px">
+            <input type="radio" id="lista2" name="lista" value="lista2">
+            <label for="lista2">Votar por Lista 2</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:14px;text-align:center">
+      <button id="votarBtn" class="btn">Emitir voto</button>
+      <button id="limpiarBtn" class="btn secondary" style="margin-left:8px">Limpiar</button>
+    </div>
+
+    <div id="mensaje" class="msg" style="display:none"></div>
+
+    <hr style="margin-top:18px">
+    <div class="small">Acciones de docente / administrador:</div>
+    <div class="admin-btns" id="adminBtns">
+      <button id="verResultados" class="btn secondary">Ver resultados</button>
+      <button id="exportarResultados" class="btn" style="margin-left:8px;background:#10b981">Exportar</button>
+      <button id="imprimirResultados" class="btn" style="margin-left:8px;background:#8485ea">Imprimir</button>
+      <button id="resetAll" class="btn" style="margin-left:8px;background:#ef6565">Reiniciar</button>
+      <canvas id="graficoResultados"></canvas>
+    </div>
+    <div style="text-align:center;margin-top:8px">
+      <button id="loginAdmin" class="btn secondary">Iniciar sesión como administrador</button>
+    </div>
+  </div>
+
+  <footer>
+    <div>GRACIAS POR SU PARTICIPACIÓN <strong>EN ESTAS ELECCIONES MUNICIPALES 2025</strong>. Los votos son estrictamente confidenciales.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
